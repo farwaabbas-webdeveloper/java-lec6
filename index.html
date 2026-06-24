@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Document Object Model</h1>
+    <p id="para"></p>
+    <p id="about"></p>
+    <button onclick="changeBg()">Change Background</button>
+    <form
+      onsubmit="
+        calculatepercentage();
+        return false;
+      "
+    >
+      <input
+        type="number"
+        name="obtMarks"
+        id="obtMarks"
+        placeholder="Enter your obtMarks"
+      />
+      <input
+        type="number"
+        name="totalMarks"
+        id="totalMarks"
+        placeholder="Enter your totalMarks"
+      />
+      <button type="Submit">Save</button>
+    </form>
+    <div id="result"></div>
+
+    <form
+      onsubmit="
+        calculateBMI();
+        return false;
+      "
+    >
+      <input
+        type="number"
+        name="weight"
+        id="weight"
+        placeholder="Enter your weight(kg)"
+      />
+      <input
+        type="number"
+        name="height"
+        id="height"
+        placeholder="Enter your height(m)"
+        step="0.01"
+      />
+      <button type="Submit">CalculateBMI</button>
+    </form>
+    <div id="bmiResult"></div>
+
+    <script src="/index.js"></script>
+  </body>
+</html>
